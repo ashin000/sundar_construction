@@ -1,0 +1,35 @@
+{
+  "name": "sundar-construction",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build && node --import tsx scripts/prerender.tsx",
+    "preview": "vite preview",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "format": "prettier --write src scripts tests index.html vite.config.ts",
+    "test:firebase": "firebase emulators:exec --project demo-sundar --only auth,firestore \"node --import tsx tests/firebase.integration.ts\""
+  },
+  "dependencies": {
+    "firebase": "13.5.1",
+    "lucide-react": "1.31.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "prettier": "3.6.2",
+    "tsx": "4.20.5",
+    "typescript": "5.9.3",
+    "vite": "8.0.13"
+  }
+}

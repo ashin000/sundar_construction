@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.firebase/
+.firebaserc
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.xlsx
+*.zip
+*.tsbuildinfo
+.DS_Store
+*service-account*.json
+*adminsdk*.json

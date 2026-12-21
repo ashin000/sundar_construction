@@ -1,0 +1,7 @@
+{"indexes":[],"fieldOverrides":[
+ {"collectionGroup":"website","fieldPath":"payload","indexes":[]},
+ {"collectionGroup":"editor","fieldPath":"payload","indexes":[]},
+ {"collectionGroup":"revisions","fieldPath":"payload","indexes":[]},
+ {"collectionGroup":"images","fieldPath":"data","indexes":[]},
+ {"collectionGroup":"website","fieldPath":"media","indexes":[]}
+]}

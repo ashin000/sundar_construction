@@ -1,0 +1,600 @@
+.admin {
+  display: grid;
+  grid-template-columns: 246px minmax(0, 1fr);
+  min-height: 100svh;
+  background: #f6f3ec;
+}
+.admin > aside {
+  background: #201e1b;
+  color: var(--paper);
+  padding: 36px 20px 26px;
+  height: 100svh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+.adminLogo {
+  font: 600 26px/1.07 var(--title);
+  letter-spacing: -0.04em;
+  padding-inline: 12px;
+  overflow-wrap: anywhere;
+}
+.adminLabel {
+  text-transform: uppercase;
+  letter-spacing: 0.17em;
+  font-size: 11px;
+  margin: 12px 12px 32px;
+  color: #e6c39e;
+}
+.admin nav {
+  display: grid;
+  gap: 5px;
+}
+.admin nav button,
+.account a,
+.back {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.admin nav button {
+  color: #e9e3d9;
+  border-radius: 4px;
+  font-size: 15px;
+  padding: 12px 14px;
+  text-align: left;
+}
+.admin nav button:hover {
+  background: #352e29;
+}
+.admin nav button[aria-current] {
+  background: var(--rust);
+  color: white;
+}
+.account {
+  margin-top: auto;
+  padding: 36px 12px 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.account a {
+  margin-top: 10px;
+  color: #ead3bd;
+}
+.adminTop,
+.previewBar,
+.listTools,
+.listItem,
+.admin .selectItem,
+.sort,
+.rowExtra,
+.notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.adminTop,
+.previewBar {
+  position: sticky;
+  top: 0;
+  z-index: 8;
+  padding: 20px 4%;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.previewBar {
+  background: #1f1e1c;
+  color: white;
+  padding-block: 10px;
+}
+.adminTop h1 {
+  font-size: 31px;
+  letter-spacing: -0.04em;
+}
+.admin small {
+  font-size: 13px;
+  color: var(--muted);
+}
+.admin .actions {
+  gap: 10px;
+}
+.admin .btn,
+.previewBar .btn {
+  font-size: 14px;
+  height: 42px;
+  padding: 0 16px;
+  gap: 8px;
+}
+.admin .btn:disabled {
+  opacity: 0.5;
+}
+.adminBody,
+.notice {
+  width: 92%;
+  max-width: 1150px;
+  margin: 30px auto;
+}
+.notice {
+  position: sticky;
+  top: 105px;
+  z-index: 6;
+  padding: 15px 20px;
+  background: var(--beige);
+  color: #4e2419;
+  border-radius: 4px;
+  box-shadow: 0 4px 9px #3322000d;
+}
+.notice button {
+  font-size: 14px;
+  text-decoration: underline;
+}
+.adminStats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.adminStats button,
+.admin .panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: clamp(20px, 2vw, 36px);
+  text-align: left;
+}
+.adminStats button:hover {
+  border-color: var(--rust);
+}
+.adminStats span {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+}
+.adminStats strong {
+  display: block;
+  color: var(--rust);
+  font: 600 42px/1.25 var(--title);
+  margin-top: 6px;
+}
+.admin .panel {
+  margin-bottom: 20px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.panel h3 {
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+.panel p {
+  margin: 10px 0 18px;
+  font-size: 15px;
+}
+.panel .tick {
+  font-size: 14px;
+  line-height: 1.3;
+  padding: 5px 0;
+  gap: 8px;
+}
+.panel .field {
+  margin-bottom: 18px;
+}
+.admin .formrow {
+  gap: 0 18px;
+}
+.field small {
+  display: block;
+  margin-top: 7px;
+  font-weight: 400;
+}
+.panel .field input,
+.panel .field textarea,
+.panel .field select,
+.rowExtra input,
+.listTools input {
+  background: #fffefb;
+  font-size: 15px;
+  padding: 10px 12px;
+}
+.listTools input,
+.rowExtra input {
+  max-width: 100%;
+  border: 1px solid #d9ccba;
+  border-radius: 4px;
+}
+.listTools {
+  margin: 0 0 20px;
+  flex-wrap: wrap;
+}
+.listTools input {
+  flex: 1;
+  max-width: 340px;
+}
+.listItem {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.listItem:first-child {
+  padding-top: 0;
+}
+.listItem:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.listItem small {
+  display: block;
+  margin-top: 4px;
+}
+.listItem .selectItem {
+  justify-content: flex-start;
+  flex: 1;
+  text-align: left;
+  min-width: 0;
+}
+.selectItem span {
+  overflow-wrap: anywhere;
+}
+.selectItem img {
+  width: 72px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.selectItem:hover,
+.admin .back,
+.sort button:hover {
+  color: var(--rust);
+}
+.admin .back {
+  gap: 5px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.listTools .back {
+  margin: 0;
+}
+.admin .textLink {
+  font-size: 14px;
+}
+.status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 4px;
+  color: #3c593b;
+  background: #eef1e9;
+}
+.status.off {
+  background: #f7f2eb;
+  color: #6b5c4c;
+}
+.sort {
+  gap: 6px;
+  justify-content: flex-start;
+}
+.sort button {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 8px;
+}
+.sort button:disabled {
+  opacity: 0.28;
+}
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.admin details {
+  border-top: 1px solid var(--line);
+  padding-block: 18px;
+}
+.admin summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.admin summary small {
+  font-weight: 400;
+  margin-left: 12px;
+}
+.admin details[open] summary {
+  margin-bottom: 20px;
+  color: var(--rust);
+}
+.rowEdit {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: center;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.subtitle {
+  padding: 16px;
+  background: var(--soft);
+}
+.rowEdit .field {
+  margin: 0;
+}
+.rowExtra {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.rowExtra input {
+  font-size: 13px;
+  padding: 6px 10px;
+  min-width: 210px;
+}
+.admin details .actions {
+  margin-top: 12px;
+}
+.adminImage,
+.editPhoto img {
+  width: 170px;
+  height: 116px;
+  object-fit: contain;
+  background: var(--soft);
+  margin: 10px 0;
+  border-radius: 4px;
+}
+.editPhoto {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  gap: 24px;
+}
+.editPhoto img {
+  object-fit: cover;
+  margin: 0 0 10px;
+}
+.editPhoto .sort {
+  margin: 10px 0;
+}
+.editPhoto p {
+  font-size: 13px;
+  margin-bottom: 0;
+}
+.upload {
+  margin: 14px 0 20px;
+}
+.upload p,
+.panel [role="alert"] {
+  color: #9a311c;
+  white-space: pre-line;
+}
+.snippet {
+  background: var(--soft);
+  border-radius: 6px;
+  padding: 24px;
+  margin-top: 22px;
+}
+.snippet h3 {
+  margin: 8px 0;
+  color: var(--rust);
+}
+.approve {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  background: #12100ec9;
+}
+.approve .panel {
+  width: min(92vw, 490px);
+}
+@media (max-width: 1020px) {
+  .admin {
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+  .admin > aside {
+    padding-inline: 12px;
+  }
+  .adminTop h1 {
+    font-size: 26px;
+  }
+  .adminStats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .admin .btn {
+    font-size: 13px;
+    padding-inline: 11px;
+  }
+  .admin .formrow,
+  .highlights {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .listItem {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .listItem .selectItem {
+    min-width: 200px;
+  }
+}
+@media (max-width: 810px) {
+  .admin {
+    display: block;
+  }
+  .admin > aside {
+    position: relative;
+    height: auto;
+    padding: 20px 5% 10px;
+    display: block;
+  }
+  .adminLogo {
+    display: block;
+    font-size: 21px;
+    padding: 0;
+    max-width: 76%;
+  }
+  .account {
+    position: absolute;
+    top: 19px;
+    right: 5%;
+    padding: 0;
+  }
+  .account a {
+    margin: 0;
+    gap: 6px;
+  }
+  .account span,
+  .adminLabel {
+    display: none;
+  }
+  .admin nav {
+    display: flex;
+    overflow: auto;
+    margin: 16px -5% 0;
+    padding: 0 5% 8px;
+    scrollbar-width: thin;
+  }
+  .admin nav button {
+    white-space: nowrap;
+    font-size: 14px;
+    padding: 9px 12px;
+    gap: 8px;
+  }
+  .adminTop {
+    padding-block: 13px;
+  }
+  .adminTop h1 {
+    font-size: 23px;
+  }
+  .adminBody,
+  .notice {
+    width: 91%;
+    margin: 20px auto;
+  }
+  .notice {
+    top: 88px;
+    font-size: 14px;
+  }
+  .admin .field input,
+  .admin .field textarea,
+  .admin .field select {
+    font-size: 16px;
+  }
+}
+@media (max-width: 590px) {
+  .adminTop {
+    display: block;
+  }
+  .adminTop > div:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .adminTop .actions {
+    margin-top: 12px;
+    gap: 7px;
+  }
+  .adminTop .btn {
+    flex: 1;
+    padding: 0 8px;
+    height: 38px;
+  }
+  .notice {
+    top: 106px;
+  }
+  .admin .panel {
+    padding: 17px;
+  }
+  .listItem .selectItem {
+    flex-basis: 100%;
+  }
+  .listTools {
+    gap: 10px;
+  }
+  .listTools input {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .adminStats {
+    gap: 10px;
+  }
+  .adminStats button {
+    padding: 16px;
+  }
+  .adminStats strong {
+    font-size: 32px;
+  }
+  .editPhoto,
+  .rowEdit {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .editPhoto img {
+    width: 100%;
+    height: 180px;
+  }
+  .rowExtra {
+    gap: 8px;
+  }
+  .rowExtra input {
+    width: 100%;
+  }
+  .subtitle {
+    padding: 12px;
+  }
+}
+.admin .field select {
+  appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 7l5 5 5-5' stroke='%23625d53' fill='none' stroke-width='1.7'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 18px;
+  background-position: right 12px center;
+}
+.highlights {
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+.exitEditor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--beige);
+  margin-top: 8px;
+}
+.demoNote {
+  padding: 12px 18px;
+  background: var(--beige);
+  color: #693621;
+  margin: 0 0 18px;
+  font-size: 14px;
+}
+.login {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  background:
+    linear-gradient(90deg, #21190dcc, #1113),
+    url(/photos/hero.webp) center/cover;
+}
+.login form {
+  padding: clamp(26px, 4vw, 56px);
+  border-radius: 6px;
+  max-width: 480px;
+  width: 100%;
+  background: var(--paper);
+}
+.login h1 {
+  font-size: 40px;
+  margin: 16px 0 28px;
+}
+.login form p {
+  margin: 16px 0;
+}
+.login .btn {
+  width: 100%;
+  margin: 12px 0;
+}
+.login .textLink {
+  font-size: 14px;
+  margin: 8px 18px 0 0;
+}

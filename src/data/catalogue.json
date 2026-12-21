@@ -1,0 +1,2795 @@
+[
+  {
+    "id": "value",
+    "name": "Value",
+    "slug": "value",
+    "rate": 1899,
+    "live": true,
+    "picks": ["19", "34", "44"],
+    "sections": [
+      {
+        "id": "8",
+        "name": "Layout",
+        "rows": [
+          { "id": "9", "text": "2D layout Plan", "heading": false },
+          { "id": "10", "text": "3D Exterior Visualization", "heading": false },
+          {
+            "id": "11",
+            "text": "Structural Design Blueprint",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "13",
+        "name": "Superstructure",
+        "rows": [
+          {
+            "id": "14",
+            "text": "Cement : Maha Cement",
+            "heading": false,
+            "key": "Cement"
+          },
+          {
+            "id": "15",
+            "text": "Steel : Any ISI Branded Steel",
+            "heading": false,
+            "key": "Steel"
+          },
+          { "id": "16", "text": "Masonry Work : M-Sand", "heading": false },
+          { "id": "17", "text": "Plastering Work : P-Sand", "heading": false },
+          {
+            "id": "18",
+            "text": "Basement Height : Up to 2 Feet",
+            "heading": false,
+            "key": "Basement height"
+          },
+          {
+            "id": "19",
+            "text": "Partiotion Wall : AAC Blocks",
+            "heading": false,
+            "key": "Partition wall"
+          },
+          {
+            "id": "20",
+            "text": "Exterior Wall : 9 inch Thickness Wall",
+            "heading": false
+          },
+          {
+            "id": "21",
+            "text": "Interior Wall : 4 inch Thickness wall",
+            "heading": false
+          },
+          {
+            "id": "22",
+            "text": "Concrete Grade : M20",
+            "heading": false,
+            "key": "Concrete grade"
+          },
+          {
+            "id": "23",
+            "text": "Floor to Floor Height : 10 Feet",
+            "heading": false,
+            "key": "Floor to floor height"
+          },
+          {
+            "id": "24",
+            "text": "Steel Reinforcement : As Per Indian Standard Codes",
+            "heading": false
+          },
+          { "id": "25", "text": "Parapet Wall : 3 Feet", "heading": false }
+        ]
+      },
+      {
+        "id": "27",
+        "name": "Bathroom",
+        "rows": [
+          { "id": "28", "text": "Wall Tiles", "heading": true },
+          { "id": "29", "text": "Coverage : Up to 7 Feet", "heading": false },
+          {
+            "id": "30",
+            "text": "Size : 2' x 1' Vitrified Tiles",
+            "heading": false
+          },
+          {
+            "id": "31",
+            "text": "Budget : Up to ₹ 35/sqft",
+            "heading": false,
+            "key": "Bathroom wall tiles"
+          },
+          { "id": "32", "text": "Bath & CP Fittings", "heading": true },
+          { "id": "33", "text": "Brand : Parryware", "heading": false },
+          {
+            "id": "34",
+            "text": "Budget : Up to ₹ 10,000 per Bathroom",
+            "heading": false,
+            "key": "Bath fittings"
+          },
+          {
+            "id": "35",
+            "text": "Features : Floor -Mounted EWC ,Wall -Mounted Wash Basin ,Pillar Tap, Health faucet , Shower Set , 2 in 1 Wall Mixer",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "37",
+        "name": "Plumbing",
+        "rows": [
+          { "id": "38", "text": "Plumbing Pipes & Fittings", "heading": true },
+          { "id": "39", "text": "Internal : CPVC", "heading": false },
+          { "id": "40", "text": "External : PVC", "heading": false },
+          {
+            "id": "41",
+            "text": "Brand : Any ISI-Certified Brand",
+            "heading": false
+          },
+          { "id": "42", "text": "Overhead Tank", "heading": true },
+          { "id": "43", "text": "Brand : Sintex", "heading": false },
+          {
+            "id": "44",
+            "text": "Capacity : 500 Liters",
+            "heading": false,
+            "key": "Overhead tank capacity"
+          },
+          {
+            "id": "45",
+            "text": "Features : 3- layered ,UV Protected ,White Colour",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "47",
+        "name": "Kitchen & dining",
+        "rows": [
+          { "id": "48", "text": "Kitchen", "heading": true },
+          {
+            "id": "49",
+            "text": "Wall Tiles : Vitrified Tiles (2' x1') - Up to ₹30/Sqft",
+            "heading": false
+          },
+          {
+            "id": "50",
+            "text": "Kitchen Top : Granite - Up to ₹ 80/Sqft",
+            "heading": false,
+            "key": "Kitchen top"
+          },
+          { "id": "51", "text": "Sink Faucet : ₹1,000", "heading": false },
+          {
+            "id": "52",
+            "text": "Kitchen Sink : Stainless Steel Single Bowel Sink - Up to ₹2,000",
+            "heading": false
+          },
+          { "id": "53", "text": "Dining", "heading": true },
+          {
+            "id": "54",
+            "text": "Wash Basin : Wall-Mounted Wash Basin",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "56",
+        "name": "Doors",
+        "rows": [
+          { "id": "57", "text": "Main Door", "heading": true },
+          {
+            "id": "58",
+            "text": "Material : Maalaysian Teak Door and Frame",
+            "heading": false
+          },
+          { "id": "59", "text": "Dimensions : 7' x 3.5'", "heading": false },
+          {
+            "id": "60",
+            "text": "Thickness : 32mm Door , 5' x 3' Frame",
+            "heading": false
+          },
+          { "id": "61", "text": "Room Doors", "heading": true },
+          {
+            "id": "62",
+            "text": "Material : White Panel Door With Sal Wood Frame",
+            "heading": false
+          },
+          { "id": "63", "text": "Dimensions : 7' x 3'", "heading": false },
+          { "id": "64", "text": "Bathroom Door", "heading": true },
+          { "id": "65", "text": "Material : PVC Door", "heading": false },
+          { "id": "66", "text": "Dimensions : 7' x 2.5'", "heading": false }
+        ]
+      },
+      {
+        "id": "68",
+        "name": "Windows & railings",
+        "rows": [
+          { "id": "69", "text": "Window", "heading": true },
+          {
+            "id": "70",
+            "text": "Type : UPVC Sliding Window",
+            "heading": false,
+            "key": "Window type"
+          },
+          { "id": "71", "text": "Maximum Size : 4' x 4'", "heading": false },
+          {
+            "id": "72",
+            "text": "Quantity : 1 Window per Room",
+            "heading": false
+          },
+          { "id": "73", "text": "Glass : 5mm Clear Glass", "heading": false },
+          { "id": "74", "text": "Railings", "heading": true },
+          {
+            "id": "75",
+            "text": "Staircase : Mild Steel Railing",
+            "heading": false
+          },
+          {
+            "id": "76",
+            "text": "Balcony : Mild Steel Railing",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "78",
+        "name": "Painting",
+        "rows": [
+          { "id": "79", "text": "Interior Painting", "heading": true },
+          {
+            "id": "80",
+            "text": "Wall Putty : 2 coats of Asian wall putty",
+            "heading": false
+          },
+          {
+            "id": "81",
+            "text": "Wall & Ceiling Paint : 1 coat of primer ,2 coats of Asian Tractor Emulsion",
+            "heading": false
+          },
+          { "id": "82", "text": "Exterior Painting", "heading": true },
+          {
+            "id": "83",
+            "text": "Exterior Paint : 1 coat of primer , 2 coats of Asian Ace paint",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "85",
+        "name": "Flooring",
+        "rows": [
+          { "id": "86", "text": "Interior", "heading": true },
+          {
+            "id": "87",
+            "text": "Living , Dining, Bedreooms & Kitchen : 2' x2' Vitrified Tiles - Up to ₹35/Sqft",
+            "heading": false
+          },
+          {
+            "id": "88",
+            "text": "Balcony & Utility : 1' x1' Tile - Up to ₹ 30/Sqft",
+            "heading": false
+          },
+          { "id": "89", "text": "Brand : Anuj /Sunheart", "heading": false },
+          { "id": "90", "text": "Exterior", "heading": true },
+          {
+            "id": "91",
+            "text": "Staircase : Granite - Up to ₹75/Sqft",
+            "heading": false
+          },
+          {
+            "id": "92",
+            "text": "Car Parking : 1' x 1' Parking Tiles - Up to ₹ 30/Sqft",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "94",
+        "name": "Electrical",
+        "rows": [
+          { "id": "95", "text": "Wiring", "heading": true },
+          { "id": "96", "text": "Brand : Orbit", "heading": false },
+          {
+            "id": "97",
+            "text": "Type : FRLS (Fire Retardant Low Smoke)",
+            "heading": false
+          },
+          { "id": "98", "text": "Switches", "heading": true },
+          { "id": "99", "text": "Brand : Orbit", "heading": false },
+          { "id": "100", "text": "Switch Boxes", "heading": true },
+          {
+            "id": "101",
+            "text": "Bedroom : 2 Switch Boxes (8-Module each) - one at entrance and one at bedside",
+            "heading": false
+          },
+          {
+            "id": "102",
+            "text": "Bathroom : 1 Switch Box(inner ) 4- Module ,1switch Box (Outer) 3-Module (with points for heater and exhaust)",
+            "heading": false
+          },
+          {
+            "id": "103",
+            "text": "Living Room : Up to 4 Switch Boxes (8-Module each)",
+            "heading": false
+          },
+          {
+            "id": "104",
+            "text": "Dining : 1 Switch Box (3-Module)",
+            "heading": false
+          },
+          {
+            "id": "105",
+            "text": "Kitchen : 3 Switch Boxes (6- Module each )(with points for HOB,chimney,and RO)",
+            "heading": false
+          },
+          {
+            "id": "106",
+            "text": "Utility : 1 Switch Box (4 -Module)",
+            "heading": false
+          },
+          {
+            "id": "107",
+            "text": "AC Points : 1 for each bedroom",
+            "heading": false
+          },
+          {
+            "id": "108",
+            "text": "Entrance : 1 Switch Box (6 Module)",
+            "heading": false
+          },
+          {
+            "id": "109",
+            "text": "Balconies : 1 Switch Box (3 Model)",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "111",
+        "name": "Free benefits",
+        "rows": [
+          {
+            "id": "112",
+            "text": "Terminate -resistant Basement",
+            "heading": false
+          },
+          { "id": "113", "text": "Granite -clad staircase", "heading": false },
+          { "id": "114", "text": "MS Railing Staircase", "heading": false },
+          {
+            "id": "115",
+            "text": "Parapet wall Construction",
+            "heading": false
+          },
+          {
+            "id": "116",
+            "text": "Loft and Shelf Construction",
+            "heading": false
+          },
+          {
+            "id": "117",
+            "text": "Kitchen Granite Countertop",
+            "heading": false
+          },
+          { "id": "118", "text": "Overhead water Tank", "heading": false }
+        ]
+      },
+      {
+        "id": "120",
+        "name": "Items not included",
+        "rows": [
+          {
+            "id": "121",
+            "text": "Compound wall : ₹ 390/Sqft",
+            "heading": false,
+            "key": "Compound wall"
+          },
+          { "id": "122", "text": "Gate : Additional Cost", "heading": false },
+          {
+            "id": "123",
+            "text": "Sump & Spectic Tank : ₹24 /liter",
+            "heading": false
+          },
+          {
+            "id": "124",
+            "text": "Electrical Connection : Not Included",
+            "heading": false
+          },
+          {
+            "id": "125",
+            "text": "Building Plan Approval : Not Included",
+            "heading": false
+          },
+          {
+            "id": "126",
+            "text": "Elevation Special Materials : Additional Cost",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "128",
+        "name": "Government sanction assistance",
+        "rows": [
+          {
+            "id": "129",
+            "text": "Construction Plan Sanction",
+            "heading": false
+          },
+          {
+            "id": "130",
+            "text": "Temporary Electricity Connection",
+            "heading": false
+          },
+          {
+            "id": "131",
+            "text": "Permanent Electrical Connection",
+            "heading": false
+          },
+          { "id": "132", "text": "Water Connection", "heading": false },
+          { "id": "133", "text": "Sewage Connection", "heading": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "essential",
+    "name": "Essential",
+    "slug": "essential",
+    "rate": 2099,
+    "live": true,
+    "picks": ["153", "168", "178"],
+    "sections": [
+      {
+        "id": "142",
+        "name": "Layout",
+        "rows": [
+          { "id": "143", "text": "2D layout Plan", "heading": false },
+          {
+            "id": "144",
+            "text": "3D Exterior Visualization",
+            "heading": false
+          },
+          {
+            "id": "145",
+            "text": "Structural Design Blueprint",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "147",
+        "name": "Superstructure",
+        "rows": [
+          {
+            "id": "148",
+            "text": "Cement : Dalmia/Chettinad",
+            "heading": false,
+            "key": "Cement"
+          },
+          {
+            "id": "149",
+            "text": "Steel : Arun Plus TMT / VIKKI TMT or Equivalent",
+            "heading": false,
+            "key": "Steel"
+          },
+          { "id": "150", "text": "Masonry Work : M-Sand", "heading": false },
+          { "id": "151", "text": "Plastering Work : P-Sand", "heading": false },
+          {
+            "id": "152",
+            "text": "Basement Height : Up to 3 Feet",
+            "heading": false,
+            "key": "Basement height"
+          },
+          {
+            "id": "153",
+            "text": "Partiotion Wall : Red Bricks",
+            "heading": false,
+            "key": "Partition wall"
+          },
+          {
+            "id": "154",
+            "text": "Exterior Wall : 9 inch Thickness Wall",
+            "heading": false
+          },
+          {
+            "id": "155",
+            "text": "Interior Wall : 4 inch Thickness wall",
+            "heading": false
+          },
+          {
+            "id": "156",
+            "text": "Concrete Grade : M20",
+            "heading": false,
+            "key": "Concrete grade"
+          },
+          {
+            "id": "157",
+            "text": "Floor to Floor Height : 10 Feet",
+            "heading": false,
+            "key": "Floor to floor height"
+          },
+          {
+            "id": "158",
+            "text": "Steel Reinforcement : As Per Indian Standard Codes",
+            "heading": false
+          },
+          { "id": "159", "text": "Parapet Wall : 3 Feet", "heading": false }
+        ]
+      },
+      {
+        "id": "161",
+        "name": "Bathroom",
+        "rows": [
+          { "id": "162", "text": "Wall Tiles", "heading": true },
+          { "id": "163", "text": "Coverage : Up to 7 Feet", "heading": false },
+          {
+            "id": "164",
+            "text": "Size : 2' x 1' Vitrified Tiles",
+            "heading": false
+          },
+          {
+            "id": "165",
+            "text": "Budget : Up to ₹ 40/sqft",
+            "heading": false,
+            "key": "Bathroom wall tiles"
+          },
+          { "id": "166", "text": "Bath & CP Fittings", "heading": true },
+          { "id": "167", "text": "Brand : Parryware", "heading": false },
+          {
+            "id": "168",
+            "text": "Budget : Up to ₹ 12,000 per Bathroom",
+            "heading": false,
+            "key": "Bath fittings"
+          },
+          {
+            "id": "169",
+            "text": "Features : Floor -Mounted EWC ,Wall -Mounted Wash Basin ,Pillar Tap, Health faucet , Shower Set , 2 in 1 Wall Mixer",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "171",
+        "name": "Plumbing",
+        "rows": [
+          { "id": "172", "text": "Plumbing Pipes & Fittings", "heading": true },
+          { "id": "173", "text": "Internal : CPVC", "heading": false },
+          { "id": "174", "text": "External : PVC", "heading": false },
+          {
+            "id": "175",
+            "text": "Brand : Any ISI-Certified Brand",
+            "heading": false
+          },
+          { "id": "176", "text": "Overhead Tank", "heading": true },
+          { "id": "177", "text": "Brand : Sintex", "heading": false },
+          {
+            "id": "178",
+            "text": "Capacity : 500 Liters",
+            "heading": false,
+            "key": "Overhead tank capacity"
+          },
+          {
+            "id": "179",
+            "text": "Features : 3- layered ,UV Protected ,White Colour",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "181",
+        "name": "Kitchen & dining",
+        "rows": [
+          { "id": "182", "text": "Kitchen", "heading": true },
+          {
+            "id": "183",
+            "text": "Wall Tiles : Vitrified Tiles (2' x1') - Up to ₹40/Sqft",
+            "heading": false
+          },
+          {
+            "id": "184",
+            "text": "Kitchen Top : Granite - Up to ₹ 90/Sqft",
+            "heading": false,
+            "key": "Kitchen top"
+          },
+          { "id": "185", "text": "Sink Faucet : ₹1,000", "heading": false },
+          {
+            "id": "186",
+            "text": "Kitchen Sink : Stainless Steel Single Bowel Sink - Up to ₹2,500",
+            "heading": false
+          },
+          { "id": "187", "text": "Dining", "heading": true },
+          {
+            "id": "188",
+            "text": "Wash Basin : Wall-Mounted Wash Basin",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "190",
+        "name": "Doors",
+        "rows": [
+          { "id": "191", "text": "Main Door", "heading": true },
+          {
+            "id": "192",
+            "text": "Material : Maalaysian Teak Door and Frame",
+            "heading": false
+          },
+          { "id": "193", "text": "Dimensions : 7' x 3.5'", "heading": false },
+          {
+            "id": "194",
+            "text": "Thickness : 32mm Door , 5' x 3' Frame",
+            "heading": false
+          },
+          { "id": "195", "text": "Room Doors", "heading": true },
+          {
+            "id": "196",
+            "text": "Material : White Panel Door With Sal Wood Frame",
+            "heading": false
+          },
+          { "id": "197", "text": "Dimensions : 7' x 3'", "heading": false },
+          { "id": "198", "text": "Bathroom Door", "heading": true },
+          { "id": "199", "text": "Material : PVC Door", "heading": false },
+          { "id": "200", "text": "Dimensions : 7' x 2.5'", "heading": false }
+        ]
+      },
+      {
+        "id": "202",
+        "name": "Windows & railings",
+        "rows": [
+          { "id": "203", "text": "Window", "heading": true },
+          {
+            "id": "204",
+            "text": "Type : UPVC Sliding Window",
+            "heading": false,
+            "key": "Window type"
+          },
+          { "id": "205", "text": "Maximum Size : 4' x 4'", "heading": false },
+          {
+            "id": "206",
+            "text": "Quantity : 1 Window per Room",
+            "heading": false
+          },
+          { "id": "207", "text": "Glass : 5mm Clear Glass", "heading": false },
+          { "id": "208", "text": "Railings", "heading": true },
+          {
+            "id": "209",
+            "text": "Staircase : Mild Steel Railing",
+            "heading": false
+          },
+          {
+            "id": "210",
+            "text": "Balcony : Mild Steel Railing",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "212",
+        "name": "Painting",
+        "rows": [
+          { "id": "213", "text": "Interior Painting", "heading": true },
+          {
+            "id": "214",
+            "text": "Wall Putty : 2 coats of Asian wall putty",
+            "heading": false
+          },
+          {
+            "id": "215",
+            "text": "Wall & Ceiling Paint : 1 coat of primer ,2 coats of Asian Tractor Emulsion",
+            "heading": false
+          },
+          { "id": "216", "text": "Exterior Painting", "heading": true },
+          {
+            "id": "217",
+            "text": "Exterior Paint : 1 coat of primer , 2 coats of Asian Ace paint",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "219",
+        "name": "Flooring",
+        "rows": [
+          { "id": "220", "text": "Interior", "heading": true },
+          {
+            "id": "221",
+            "text": "Living , Dining, Bedreooms & Kitchen : 2' x2' Vitrified Tiles - Up to ₹45/Sqft",
+            "heading": false
+          },
+          {
+            "id": "222",
+            "text": "Balcony & Utility : 1' x1' Tile - Up to ₹ 35/Sqft",
+            "heading": false
+          },
+          { "id": "223", "text": "Brand : Anuj /Sunheart", "heading": false },
+          { "id": "224", "text": "Exterior", "heading": true },
+          {
+            "id": "225",
+            "text": "Staircase : Granite - Up to ₹90/Sqft",
+            "heading": false
+          },
+          {
+            "id": "226",
+            "text": "Car Parking : 1' x 1' Parking Tiles - Up to ₹ 35/Sqft",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "228",
+        "name": "Electrical",
+        "rows": [
+          { "id": "229", "text": "Wiring", "heading": true },
+          { "id": "230", "text": "Brand : Orbit", "heading": false },
+          {
+            "id": "231",
+            "text": "Type : FRLS (Fire Retardant Low Smoke)",
+            "heading": false
+          },
+          { "id": "232", "text": "Switches", "heading": true },
+          { "id": "233", "text": "Brand : GM", "heading": false },
+          { "id": "234", "text": "Switch Boxes", "heading": true },
+          {
+            "id": "235",
+            "text": "Bedroom : 2 Switch Boxes (8-Module each) - one at entrance and one at bedside",
+            "heading": false
+          },
+          {
+            "id": "236",
+            "text": "Bathroom : 1 Switch Box(inner ) 4- Module ,1switch Box (Outer) 3-Module (with points for heater and exhaust)",
+            "heading": false
+          },
+          {
+            "id": "237",
+            "text": "Living Room : Up to 4 Switch Boxes (8-Module each)",
+            "heading": false
+          },
+          {
+            "id": "238",
+            "text": "Dining : 1 Switch Box (3-Module)",
+            "heading": false
+          },
+          {
+            "id": "239",
+            "text": "Pooja : 1 Switch Box (3-Module)",
+            "heading": false
+          },
+          {
+            "id": "240",
+            "text": "Kitchen : 3 Switch Boxes (6- Module each )(with points for HOB,chimney,and RO)",
+            "heading": false
+          },
+          {
+            "id": "241",
+            "text": "Utility : 1 Switch Box (4 -Module)",
+            "heading": false
+          },
+          {
+            "id": "242",
+            "text": "AC Points : 1 for each bedroom",
+            "heading": false
+          },
+          {
+            "id": "243",
+            "text": "Entrance : 1 Switch Box (6 Module)",
+            "heading": false
+          },
+          {
+            "id": "244",
+            "text": "Balconies : 1 Switch Box (3 Model)",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "246",
+        "name": "Free benefits",
+        "rows": [
+          {
+            "id": "247",
+            "text": "Terminate -resistant Basement",
+            "heading": false
+          },
+          { "id": "248", "text": "Granite -clad staircase", "heading": false },
+          { "id": "249", "text": "MS Railing Staircase", "heading": false },
+          {
+            "id": "250",
+            "text": "Parapet wall Construction",
+            "heading": false
+          },
+          {
+            "id": "251",
+            "text": "Damp Proofing for Terrace",
+            "heading": false
+          },
+          {
+            "id": "252",
+            "text": "Loft and Shelf Construction",
+            "heading": false
+          },
+          {
+            "id": "253",
+            "text": "Kitchen Granite Countertop",
+            "heading": false
+          },
+          { "id": "254", "text": "Overhead water Tank", "heading": false }
+        ]
+      },
+      {
+        "id": "256",
+        "name": "Items not included",
+        "rows": [
+          {
+            "id": "257",
+            "text": "Compound wall : ₹ 390/Sqft",
+            "heading": false,
+            "key": "Compound wall"
+          },
+          { "id": "258", "text": "Gate : Additional Cost", "heading": false },
+          {
+            "id": "259",
+            "text": "Sump & Spectic Tank : ₹24 /liter",
+            "heading": false
+          },
+          {
+            "id": "260",
+            "text": "Electrical Connection : Not Included",
+            "heading": false
+          },
+          {
+            "id": "261",
+            "text": "Building Plan Approval : Not Included",
+            "heading": false
+          },
+          {
+            "id": "262",
+            "text": "Elevation Special Materials : Additional Cost",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "264",
+        "name": "Government sanction assistance",
+        "rows": [
+          {
+            "id": "265",
+            "text": "Construction Plan Sanction",
+            "heading": false
+          },
+          {
+            "id": "266",
+            "text": "Temporary Electricity Connection",
+            "heading": false
+          },
+          {
+            "id": "267",
+            "text": "Permanent Electrical Connection",
+            "heading": false
+          },
+          { "id": "268", "text": "Water Connection", "heading": false },
+          { "id": "269", "text": "Sewage Connection", "heading": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "premium",
+    "name": "Premium",
+    "slug": "premium",
+    "rate": 2199,
+    "live": true,
+    "picks": ["291", "307", "317"],
+    "sections": [
+      {
+        "id": "278",
+        "name": "Layout",
+        "rows": [
+          { "id": "279", "text": "2D layout Plan", "heading": false },
+          {
+            "id": "280",
+            "text": "3D Exterior Visualization",
+            "heading": false
+          },
+          {
+            "id": "281",
+            "text": "Structural Design Blueprint",
+            "heading": false
+          },
+          { "id": "282", "text": "Electrical System Plan", "heading": false },
+          { "id": "283", "text": "Plumbing System Layout", "heading": false }
+        ]
+      },
+      {
+        "id": "285",
+        "name": "Superstructure",
+        "rows": [
+          {
+            "id": "286",
+            "text": "Cement : Ramco / ACC (Adani Cement)",
+            "heading": false,
+            "key": "Cement"
+          },
+          {
+            "id": "287",
+            "text": "Steel : ARS /GBR /Pulkit",
+            "heading": false,
+            "key": "Steel"
+          },
+          { "id": "288", "text": "Masonry Work : M-Sand", "heading": false },
+          { "id": "289", "text": "Plastering Work : P-Sand", "heading": false },
+          {
+            "id": "290",
+            "text": "Basement Height : Up to 3.5 Feet",
+            "heading": false,
+            "key": "Basement height"
+          },
+          {
+            "id": "291",
+            "text": "Partiotion Wall : Box- cut Bricks",
+            "heading": false,
+            "key": "Partition wall"
+          },
+          {
+            "id": "292",
+            "text": "Exterior Wall : 9 inch Thickness Chamber Box Bricks",
+            "heading": false
+          },
+          {
+            "id": "293",
+            "text": "Interior Wall : 4 inch Thickness Chamber Box Bricks",
+            "heading": false
+          },
+          {
+            "id": "294",
+            "text": "Concrete Grade : M20",
+            "heading": false,
+            "key": "Concrete grade"
+          },
+          {
+            "id": "295",
+            "text": "Floor to Floor Height : 10 Feet",
+            "heading": false,
+            "key": "Floor to floor height"
+          },
+          {
+            "id": "296",
+            "text": "Steel Reinforcement : As Per Indian Standard Codes",
+            "heading": false
+          },
+          {
+            "id": "297",
+            "text": "Parapet Wall : 3 Feet Height, 6 inch Thick",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "299",
+        "name": "Bathroom",
+        "rows": [
+          { "id": "300", "text": "Wall Tiles", "heading": true },
+          {
+            "id": "301",
+            "text": "Coverage : Full Height (Up to Celling)",
+            "heading": false
+          },
+          {
+            "id": "302",
+            "text": "Size : 2' x 2' Vitrified Tiles",
+            "heading": false
+          },
+          {
+            "id": "303",
+            "text": "Budget : Up to ₹ 55/sqft",
+            "heading": false,
+            "key": "Bathroom wall tiles"
+          },
+          {
+            "id": "304",
+            "text": "Colour : Consistent colour for Two Bathroom",
+            "heading": false
+          },
+          { "id": "305", "text": "Bath & CP Fittings", "heading": true },
+          { "id": "306", "text": "Brand : Parryware", "heading": false },
+          {
+            "id": "307",
+            "text": "Budget : Up to ₹ 18,000 per Bathroom",
+            "heading": false,
+            "key": "Bath fittings"
+          },
+          {
+            "id": "308",
+            "text": "Features : Wall -Mounted EWC ,Wall -Mounted Wash Basin ,Pillar Tap, Health faucet , Shower Set , 2 in 1 Wall Mixer",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "310",
+        "name": "Plumbing",
+        "rows": [
+          { "id": "311", "text": "Plumbing Pipes & Fittings", "heading": true },
+          { "id": "312", "text": "Internal : CPVC", "heading": false },
+          { "id": "313", "text": "External : UPVC", "heading": false },
+          {
+            "id": "314",
+            "text": "Brand : Prince or Equivalent",
+            "heading": false
+          },
+          { "id": "315", "text": "Overhead Tank", "heading": true },
+          { "id": "316", "text": "Brand : Sintex", "heading": false },
+          {
+            "id": "317",
+            "text": "Capacity : 1000 Liters",
+            "heading": false,
+            "key": "Overhead tank capacity"
+          },
+          {
+            "id": "318",
+            "text": "Features : 3- layered ,UV Protected ,White Colour",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "320",
+        "name": "Kitchen & dining",
+        "rows": [
+          { "id": "321", "text": "Kitchen", "heading": true },
+          {
+            "id": "322",
+            "text": "Wall Tiles : Vitrified Tiles (2' x 2') - Up to ₹50/Sqft",
+            "heading": false
+          },
+          {
+            "id": "323",
+            "text": "Kitchen Top : Granite - Up to ₹ 130/Sqft",
+            "heading": false,
+            "key": "Kitchen top"
+          },
+          { "id": "324", "text": "Sink Faucet : ₹2,000", "heading": false },
+          {
+            "id": "325",
+            "text": "Kitchen Sink : Stainless Steel Single Bowel Sink - Up to ₹3,500",
+            "heading": false
+          },
+          { "id": "326", "text": "Dining", "heading": true },
+          {
+            "id": "327",
+            "text": "Wash Basin : Wall-Mounted Wash Basin",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "329",
+        "name": "Doors",
+        "rows": [
+          { "id": "330", "text": "Main Door", "heading": true },
+          {
+            "id": "331",
+            "text": "Material : Maalaysian Teak Door and Frame",
+            "heading": false
+          },
+          { "id": "332", "text": "Dimensions : 7' x 3.5'", "heading": false },
+          {
+            "id": "333",
+            "text": "Thickness : 32mm Door , 5' x 3' Frame",
+            "heading": false
+          },
+          { "id": "334", "text": "Room Doors", "heading": true },
+          {
+            "id": "335",
+            "text": "Material : Flush Door With Sal Wood Frame",
+            "heading": false
+          },
+          { "id": "336", "text": "Dimensions : 7' x 3'", "heading": false },
+          { "id": "337", "text": "Bathroom Door", "heading": true },
+          {
+            "id": "338",
+            "text": "Material : WPC Door and Frame",
+            "heading": false
+          },
+          { "id": "339", "text": "Dimensions : 7' x 2.5'", "heading": false }
+        ]
+      },
+      {
+        "id": "341",
+        "name": "Windows & railings",
+        "rows": [
+          { "id": "342", "text": "Window", "heading": true },
+          {
+            "id": "343",
+            "text": "Type : UPVC Open Window",
+            "heading": false,
+            "key": "Window type"
+          },
+          { "id": "344", "text": "Maximum Size : 5' x 5'", "heading": false },
+          {
+            "id": "345",
+            "text": "Quantity : 1 Window per Room",
+            "heading": false
+          },
+          { "id": "346", "text": "Glass : 5mm Clear Glass", "heading": false },
+          { "id": "347", "text": "Railings", "heading": true },
+          {
+            "id": "348",
+            "text": "Staircase : Stainless Steel Grade 304",
+            "heading": false
+          },
+          {
+            "id": "349",
+            "text": "Balcony : Stainless Steel Grade 304 with 8mm Toughened Glass and Posts for Limited Area",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "351",
+        "name": "Painting",
+        "rows": [
+          { "id": "352", "text": "Interior Painting", "heading": true },
+          {
+            "id": "353",
+            "text": "Wall Putty : 2 coats of Asian wall putty",
+            "heading": false
+          },
+          {
+            "id": "354",
+            "text": "Wall & Ceiling Paint : 1 coat of primer ,2 coats of Asian Premium Paint",
+            "heading": false
+          },
+          { "id": "355", "text": "Exterior Painting", "heading": true },
+          {
+            "id": "356",
+            "text": "Exterior Paint : 1 coat of primer , 2 coats of Asian Apex",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "358",
+        "name": "Flooring",
+        "rows": [
+          { "id": "359", "text": "Interior", "heading": true },
+          {
+            "id": "360",
+            "text": "Living , Dining, Bedreooms & Kitchen : 4' x2' Vitrified Tiles - Up to ₹65/Sqft",
+            "heading": false
+          },
+          {
+            "id": "361",
+            "text": "Balcony & Utility : 2' x 2' Antiskied Tiles- Up to ₹ 50/Sqft",
+            "heading": false
+          },
+          { "id": "362", "text": "Brand : KAG / Sparrow", "heading": false },
+          { "id": "363", "text": "Exterior", "heading": true },
+          {
+            "id": "364",
+            "text": "Staircase : Granite - Up to ₹110/Sqft",
+            "heading": false
+          },
+          {
+            "id": "365",
+            "text": "Car Parking : 1' x 1' Heavy Duty Tiles - Up to ₹ 50/Sqft",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "367",
+        "name": "Electrical",
+        "rows": [
+          { "id": "368", "text": "Wiring", "heading": true },
+          { "id": "369", "text": "Brand : Finolex", "heading": false },
+          {
+            "id": "370",
+            "text": "Type : FRLS (Fire Retardant Low Smoke)",
+            "heading": false
+          },
+          { "id": "371", "text": "Switches", "heading": true },
+          { "id": "372", "text": "Brand : GM", "heading": false },
+          { "id": "373", "text": "Switch Boxes", "heading": true },
+          {
+            "id": "374",
+            "text": "Bedroom : 3 Switch Boxes (8-Module each)",
+            "heading": false
+          },
+          {
+            "id": "375",
+            "text": "Bathroom : 1 Switch Box(inner ) 4- Module ,1switch Box (Outer) 3-Module (with points for heater and exhaust)",
+            "heading": false
+          },
+          {
+            "id": "376",
+            "text": "Living Room : Up to 4 Switch Boxes (8-Module each)",
+            "heading": false
+          },
+          {
+            "id": "377",
+            "text": "Dining : 1 Switch Box (8-Module)",
+            "heading": false
+          },
+          {
+            "id": "378",
+            "text": "Pooja : 1 Switch Box (3-Module)",
+            "heading": false
+          },
+          {
+            "id": "379",
+            "text": "Kitchen : 3 Switch Boxes (6- Module each )(with points for HOB,chimney,and RO)",
+            "heading": false
+          },
+          {
+            "id": "380",
+            "text": "Utility : 1 Switch Box (4 -Module)",
+            "heading": false
+          },
+          {
+            "id": "381",
+            "text": "AC Points : 1 for each bedroom, 1 for living room",
+            "heading": false
+          },
+          {
+            "id": "382",
+            "text": "Entrance : 1 Switch Box (6 Module)",
+            "heading": false
+          },
+          {
+            "id": "383",
+            "text": "Balconies : 1 Switch Box (3 Model)",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "385",
+        "name": "Free benefits",
+        "rows": [
+          {
+            "id": "386",
+            "text": "Terminate -resistant Basement",
+            "heading": false
+          },
+          { "id": "387", "text": "Granite -clad staircase", "heading": false },
+          { "id": "388", "text": "SS Railing for Staircase", "heading": false },
+          {
+            "id": "389",
+            "text": "Parapet wall Construction",
+            "heading": false
+          },
+          {
+            "id": "390",
+            "text": "Damp Proofing for Terrace",
+            "heading": false
+          },
+          {
+            "id": "391",
+            "text": "Loft and Shelf Construction",
+            "heading": false
+          },
+          {
+            "id": "392",
+            "text": "Kitchen Granite Countertop",
+            "heading": false
+          },
+          { "id": "393", "text": "Overhead water Tank", "heading": false }
+        ]
+      },
+      {
+        "id": "395",
+        "name": "Items not included",
+        "rows": [
+          {
+            "id": "396",
+            "text": "Compound wall : ₹ 390/Sqft",
+            "heading": false,
+            "key": "Compound wall"
+          },
+          { "id": "397", "text": "Gate : Additional Cost", "heading": false },
+          {
+            "id": "398",
+            "text": "Sump & Spectic Tank : ₹24 /liter",
+            "heading": false
+          },
+          {
+            "id": "399",
+            "text": "Electrical Connection : Not Included",
+            "heading": false
+          },
+          {
+            "id": "400",
+            "text": "Building Plan Approval : Not Included",
+            "heading": false
+          },
+          {
+            "id": "401",
+            "text": "Elevation Special Materials : Additional Cost",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "403",
+        "name": "Government sanction assistance",
+        "rows": [
+          {
+            "id": "404",
+            "text": "Construction Plan Sanction",
+            "heading": false
+          },
+          {
+            "id": "405",
+            "text": "Temporary Electricity Connection",
+            "heading": false
+          },
+          {
+            "id": "406",
+            "text": "Permanent Electrical Connection",
+            "heading": false
+          },
+          { "id": "407", "text": "Water Connection", "heading": false },
+          { "id": "408", "text": "Sewage Connection", "heading": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gold",
+    "name": "Gold",
+    "slug": "gold",
+    "rate": 2299,
+    "live": true,
+    "picks": ["696", "698", "699"],
+    "sections": [
+      {
+        "id": "695",
+        "name": "Highlights",
+        "rows": [
+          { "id": "696", "text": "Sump 3000 liters", "heading": false },
+          { "id": "697", "text": "Septic Tank 3000 liters", "heading": false },
+          {
+            "id": "698",
+            "text": "Compound wall (500 Sq feet Maximum)",
+            "heading": false,
+            "key": "Compound wall"
+          },
+          { "id": "699", "text": "Main Gate", "heading": false },
+          { "id": "700", "text": "Light and Fans", "heading": false }
+        ]
+      },
+      {
+        "id": "702",
+        "name": "Layout",
+        "rows": [
+          { "id": "703", "text": "2D layout Plan", "heading": false },
+          {
+            "id": "704",
+            "text": "3D Exterior Visualization",
+            "heading": false
+          },
+          {
+            "id": "705",
+            "text": "Structural Design Blueprint",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "707",
+        "name": "Superstructure",
+        "rows": [
+          {
+            "id": "708",
+            "text": "Cement : Dalmia/Chettinad",
+            "heading": false,
+            "key": "Cement"
+          },
+          {
+            "id": "709",
+            "text": "Steel : Arun Plus FE 550 / Vikki TMT or Equivalent",
+            "heading": false,
+            "key": "Steel"
+          },
+          { "id": "710", "text": "Masonry Work : M-Sand", "heading": false },
+          { "id": "711", "text": "Plastering Work : P-Sand", "heading": false },
+          {
+            "id": "712",
+            "text": "Basement Height : Up to 3 Feet",
+            "heading": false,
+            "key": "Basement height"
+          },
+          {
+            "id": "713",
+            "text": "Partiotion Wall : Red Bricks",
+            "heading": false,
+            "key": "Partition wall"
+          },
+          {
+            "id": "714",
+            "text": "Exterior Wall : 9 inch Thickness Wall",
+            "heading": false
+          },
+          {
+            "id": "715",
+            "text": "Interior Wall : 4 inch Thickness wall",
+            "heading": false
+          },
+          {
+            "id": "716",
+            "text": "Concrete Grade : M20",
+            "heading": false,
+            "key": "Concrete grade"
+          },
+          {
+            "id": "717",
+            "text": "Floor to Floor Height : 10 Feet",
+            "heading": false,
+            "key": "Floor to floor height"
+          },
+          {
+            "id": "718",
+            "text": "Steel Reinforcement : As Per Indian Standard Codes",
+            "heading": false
+          },
+          { "id": "719", "text": "Parapet Wall : 3 Feet", "heading": false }
+        ]
+      },
+      {
+        "id": "721",
+        "name": "Bathroom",
+        "rows": [
+          { "id": "722", "text": "Tile", "heading": true },
+          {
+            "id": "723",
+            "text": "Wall Tiles Coverage : Up to 7 Feet",
+            "heading": false
+          },
+          {
+            "id": "724",
+            "text": "Size : 2' x1 ' Vitrified Tiles",
+            "heading": false
+          },
+          {
+            "id": "725",
+            "text": "Budget : Up to ₹ 40 /Sqft",
+            "heading": false,
+            "key": "Bathroom wall tiles"
+          },
+          { "id": "726", "text": "Fittings", "heading": true },
+          {
+            "id": "727",
+            "text": "Bath & CP Fittings Brand : Parryware",
+            "heading": false
+          },
+          {
+            "id": "728",
+            "text": "size : 2' x1 ' Vitrified Tiles",
+            "heading": false
+          },
+          {
+            "id": "729",
+            "text": "Budget : Up to ₹2,000 per Bathroom",
+            "heading": false,
+            "key": "Bath fittings"
+          },
+          {
+            "id": "730",
+            "text": "Features : Floor -Mounted EWC, Wall-Mounted Wah Basin,Pillar Tap, Health Faucet,Shower Set 2 in 1 Wall Mixer",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "732",
+        "name": "Kitchen & dining",
+        "rows": [
+          { "id": "733", "text": "Kitchen", "heading": true },
+          {
+            "id": "734",
+            "text": "Wall Tiles : Vitrified Tiles (2' x1') - Up to ₹40/Sqft",
+            "heading": false
+          },
+          {
+            "id": "735",
+            "text": "Kitchen Top : Granite - Up to ₹ 90/Sqft",
+            "heading": false,
+            "key": "Kitchen top"
+          },
+          { "id": "736", "text": "Sink Faucet : ₹1,000", "heading": false },
+          {
+            "id": "737",
+            "text": "Kitchen Sink : Stainless Steel Single Bowel Sink - Up to ₹2,500",
+            "heading": false
+          },
+          {
+            "id": "738",
+            "text": "Wash Basin : Wall-Mounted Wash Basin",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "740",
+        "name": "Doors & windows",
+        "rows": [
+          {
+            "id": "741",
+            "text": "Main door : Malaysian Teak",
+            "heading": false
+          },
+          {
+            "id": "742",
+            "text": "Room doors : White panel door with sal wood frame",
+            "heading": false
+          },
+          { "id": "743", "text": "Bathromm doors : PVC", "heading": false },
+          {
+            "id": "744",
+            "text": "Windows : UPVC Open Window",
+            "heading": false,
+            "key": "Window type"
+          },
+          { "id": "745", "text": "Railings : SS Grade 304", "heading": false }
+        ]
+      },
+      {
+        "id": "747",
+        "name": "Painting",
+        "rows": [
+          {
+            "id": "748",
+            "text": "Interor : Asian Premium Paint",
+            "heading": false
+          },
+          { "id": "749", "text": "Exterior : Asian Apex", "heading": false }
+        ]
+      },
+      {
+        "id": "751",
+        "name": "Flooring",
+        "rows": [
+          {
+            "id": "752",
+            "text": "Interior : 2 x2 Vitrified tiles (₹45/Sqft)",
+            "heading": false
+          },
+          {
+            "id": "753",
+            "text": "Balcony : 1 x 1 tiles (₹35/Sqft)",
+            "heading": false
+          },
+          { "id": "754", "text": "Brand : Anuj / Sunheart", "heading": false }
+        ]
+      },
+      {
+        "id": "756",
+        "name": "Electrical",
+        "rows": [
+          { "id": "757", "text": "Wiring : Orbits FRLS", "heading": false },
+          { "id": "758", "text": "Switches : GM", "heading": false }
+        ]
+      },
+      {
+        "id": "760",
+        "name": "Free benefits",
+        "rows": [
+          {
+            "id": "761",
+            "text": "Terminate -resistant Basement",
+            "heading": false
+          },
+          { "id": "762", "text": "MS Railing", "heading": false },
+          { "id": "763", "text": "Granite staircase", "heading": false },
+          { "id": "764", "text": "Terrace waterproofing", "heading": false },
+          { "id": "765", "text": "Overhead water tank", "heading": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elite",
+    "name": "Elite",
+    "slug": "elite",
+    "rate": 2499,
+    "live": true,
+    "picks": ["431", "446", "456"],
+    "sections": [
+      {
+        "id": "416",
+        "name": "Layout",
+        "rows": [
+          { "id": "417", "text": "2D layout Plan", "heading": false },
+          {
+            "id": "418",
+            "text": "3D Exterior Visualization",
+            "heading": false
+          },
+          { "id": "419", "text": "Partial 3D Floor Plan", "heading": false },
+          {
+            "id": "420",
+            "text": "Structural Design Blueprint",
+            "heading": false
+          },
+          { "id": "421", "text": "Electrical System Plan", "heading": false },
+          { "id": "422", "text": "Plumbing System Layout", "heading": false },
+          {
+            "id": "423",
+            "text": "Furniture Arrangement : All Floor (2D)",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "425",
+        "name": "Superstructure",
+        "rows": [
+          {
+            "id": "426",
+            "text": "Cement : Ultratech / Coramandel / JSW",
+            "heading": false,
+            "key": "Cement"
+          },
+          {
+            "id": "427",
+            "text": "Steel : Isteel / Vizag or Equivalent",
+            "heading": false,
+            "key": "Steel"
+          },
+          { "id": "428", "text": "Masonry Work : M-Sand", "heading": false },
+          {
+            "id": "429",
+            "text": "Plastering Work : River Sand",
+            "heading": false
+          },
+          {
+            "id": "430",
+            "text": "Basement Height : Up to 4 Feet",
+            "heading": false,
+            "key": "Basement height"
+          },
+          {
+            "id": "431",
+            "text": "Partiotion Wall : Box- cut Bricks",
+            "heading": false,
+            "key": "Partition wall"
+          },
+          {
+            "id": "432",
+            "text": "Exterior Wall : 9 inch Thickness Wire -Cut Bricks",
+            "heading": false
+          },
+          {
+            "id": "433",
+            "text": "Interior Wall : 4 inch Thickness Wire -Cut Bricks",
+            "heading": false
+          },
+          {
+            "id": "434",
+            "text": "Concrete Grade : M20",
+            "heading": false,
+            "key": "Concrete grade"
+          },
+          {
+            "id": "435",
+            "text": "Floor to Floor Height : 11 Feet",
+            "heading": false,
+            "key": "Floor to floor height"
+          },
+          {
+            "id": "436",
+            "text": "Steel Reinforcement : As Per Indian Standard Codes",
+            "heading": false
+          },
+          {
+            "id": "437",
+            "text": "Parapet Wall : 3.5 Feet Height, 6 inch Thick",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "439",
+        "name": "Bathroom",
+        "rows": [
+          { "id": "440", "text": "Wall Tiles", "heading": true },
+          {
+            "id": "441",
+            "text": "Coverage : Full Height (Up to Celling)",
+            "heading": false
+          },
+          {
+            "id": "442",
+            "text": "Size : 4' x 2' Vitrified Tiles",
+            "heading": false
+          },
+          {
+            "id": "443",
+            "text": "Budget : Up to ₹ 75/sqft",
+            "heading": false,
+            "key": "Bathroom wall tiles"
+          },
+          { "id": "444", "text": "Bath & CP Fittings", "heading": true },
+          { "id": "445", "text": "Brand : Jaquar", "heading": false },
+          {
+            "id": "446",
+            "text": "Budget : Up to ₹ 24,000 per Bathroom",
+            "heading": false,
+            "key": "Bath fittings"
+          },
+          {
+            "id": "447",
+            "text": "Features : Wall -Mounted EWC ,Wall -Mounted Wash Basin ,Pillar Tap, Health faucet , Shower Concealed Wall Mixer",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "449",
+        "name": "Plumbing",
+        "rows": [
+          { "id": "450", "text": "Plumbing Pipes & Fittings", "heading": true },
+          { "id": "451", "text": "Internal : CPVC", "heading": false },
+          { "id": "452", "text": "External : UPVC", "heading": false },
+          {
+            "id": "453",
+            "text": "Brand : Ashirwad / Astral",
+            "heading": false
+          },
+          { "id": "454", "text": "Overhead Tank", "heading": true },
+          { "id": "455", "text": "Brand : Sintex", "heading": false },
+          {
+            "id": "456",
+            "text": "Capacity : 2000 Liters",
+            "heading": false,
+            "key": "Overhead tank capacity"
+          }
+        ]
+      },
+      {
+        "id": "458",
+        "name": "Kitchen & dining",
+        "rows": [
+          { "id": "459", "text": "Kitchen", "heading": true },
+          {
+            "id": "460",
+            "text": "Wall Tiles : Vitrified Tiles (4' x 2') - Up to ₹60/Sqft",
+            "heading": false
+          },
+          {
+            "id": "461",
+            "text": "Kitchen Top : Granite - Up to ₹ 140/Sqft",
+            "heading": false,
+            "key": "Kitchen top"
+          },
+          {
+            "id": "462",
+            "text": "Sink Faucet : Designer Brand - Up to ₹3,000",
+            "heading": false
+          },
+          {
+            "id": "463",
+            "text": "Kitchen Sink : Quartz Sink with Drain - Up to ₹4,000",
+            "heading": false
+          },
+          { "id": "464", "text": "Dining", "heading": true },
+          {
+            "id": "465",
+            "text": "Wash Basin : Granite Countertop with Wash Basin",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "467",
+        "name": "Doors",
+        "rows": [
+          { "id": "468", "text": "Main Door", "heading": true },
+          {
+            "id": "469",
+            "text": "Material :Ghana Teak Door and Frame",
+            "heading": false
+          },
+          { "id": "470", "text": "Dimensions : 8' x 4'", "heading": false },
+          {
+            "id": "471",
+            "text": "Thickness : 32mm Door , 5' x 3' Frame",
+            "heading": false
+          },
+          { "id": "472", "text": "Room Doors", "heading": true },
+          {
+            "id": "473",
+            "text": "Material : Flush Door With Laminate , Ghana Wood Frame",
+            "heading": false
+          },
+          { "id": "474", "text": "Dimensions : 7' x 3'", "heading": false },
+          { "id": "475", "text": "Bathroom Door", "heading": true },
+          {
+            "id": "476",
+            "text": "Material : WPC Door and Frame",
+            "heading": false
+          },
+          { "id": "477", "text": "Dimensions : 7' x 2.5'", "heading": false }
+        ]
+      },
+      {
+        "id": "479",
+        "name": "Windows & railings",
+        "rows": [
+          { "id": "480", "text": "Window", "heading": true },
+          {
+            "id": "481",
+            "text": "Type : UPVC Open Window",
+            "heading": false,
+            "key": "Window type"
+          },
+          {
+            "id": "482",
+            "text": "Maximum Size : No Restrictions",
+            "heading": false
+          },
+          { "id": "483", "text": "Glass : 5mm Clear Glass", "heading": false },
+          { "id": "484", "text": "Railings", "heading": true },
+          {
+            "id": "485",
+            "text": "Staircase : Stainless Steel Grade 304",
+            "heading": false
+          },
+          {
+            "id": "486",
+            "text": "Balcony : 10mm Full Toughened Glass with Grade 304 Staineless Steel Railing for Limited Area",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "488",
+        "name": "Painting",
+        "rows": [
+          { "id": "489", "text": "Interior Painting", "heading": true },
+          {
+            "id": "490",
+            "text": "Wall Putty : 2 coats of Asian wall putty",
+            "heading": false
+          },
+          {
+            "id": "491",
+            "text": "Wall & Ceiling Paint : 1 coat of primer ,2 coats of Asian Premium Paint",
+            "heading": false
+          },
+          { "id": "492", "text": "Exterior Painting", "heading": true },
+          {
+            "id": "493",
+            "text": "Exterior Paint : 1 coat of primer , 2 coats of Asian Apex Ultima Protek",
+            "heading": false
+          },
+          {
+            "id": "494",
+            "text": "Elevation Putty : 2 coats of Asian Putty on the front elevation",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "496",
+        "name": "Flooring",
+        "rows": [
+          { "id": "497", "text": "Interior", "heading": true },
+          {
+            "id": "498",
+            "text": "Living , Dining, Bedreooms & Kitchen : 4' x2' Vitrified Tiles - Up to ₹80/Sqft",
+            "heading": false
+          },
+          {
+            "id": "499",
+            "text": "Balcony & Utility : 2' x 2' Antiskied Tiles- Up to ₹ 60/Sqft",
+            "heading": false
+          },
+          { "id": "500", "text": "Brand : Kajaria / Accord", "heading": false },
+          { "id": "501", "text": "Exterior", "heading": true },
+          {
+            "id": "502",
+            "text": "Staircase : Granite - Up to ₹160/Sqft",
+            "heading": false
+          },
+          {
+            "id": "503",
+            "text": "Car Parking : 2' x 2' Heavy Stone - Up to ₹ 80/Sqft",
+            "heading": false
+          },
+          {
+            "id": "504",
+            "text": "Terrace : Plain Terracotta Weathering clay tiles",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "506",
+        "name": "Electrical",
+        "rows": [
+          { "id": "507", "text": "Wiring", "heading": true },
+          { "id": "508", "text": "Brand : Polycab", "heading": false },
+          {
+            "id": "509",
+            "text": "Type : FRLS (Fire Retardant Low Smoke)",
+            "heading": false
+          },
+          { "id": "510", "text": "Switches", "heading": true },
+          { "id": "511", "text": "Points : No Restriction", "heading": false },
+          { "id": "512", "text": "Brand : Legrand", "heading": false },
+          { "id": "513", "text": "Electrical Outlets", "heading": true },
+          {
+            "id": "514",
+            "text": "Required Outlets : Lifts, DG, Curtain Motors, Swimming Pool,RO Plant, Pressure Pump, Intercom, Surveilance System ,Exterior Light Point,Gate Automation , Lightning Arrester,Hybrid Solar Heater, Water Fountain,HVAC System",
+            "heading": false
+          },
+          { "id": "515", "text": "Electrical Panel Board", "heading": true },
+          {
+            "id": "516",
+            "text": "Capacity : Up to 2 Service Connections",
+            "heading": false
+          },
+          {
+            "id": "517",
+            "text": "Type : RLCB (Residual LeakageCircuit Breaker ) Exterior Grade",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "519",
+        "name": "Free benefits",
+        "rows": [
+          {
+            "id": "520",
+            "text": "Terminate -resistant Basement",
+            "heading": false
+          },
+          { "id": "521", "text": "Granite -clad staircase", "heading": false },
+          { "id": "522", "text": "SS Railing for Staircase", "heading": false },
+          {
+            "id": "523",
+            "text": "Parapet wall Construction",
+            "heading": false
+          },
+          {
+            "id": "524",
+            "text": "Damp Proofing for Terrace",
+            "heading": false
+          },
+          {
+            "id": "525",
+            "text": "Loft and Shelf Construction",
+            "heading": false
+          },
+          {
+            "id": "526",
+            "text": "Kitchen Granite Countertop",
+            "heading": false
+          },
+          { "id": "527", "text": "Overhead water Tank", "heading": false }
+        ]
+      },
+      {
+        "id": "529",
+        "name": "Items not included",
+        "rows": [
+          {
+            "id": "530",
+            "text": "Compound wall : ₹ 390/Sqft",
+            "heading": false,
+            "key": "Compound wall"
+          },
+          { "id": "531", "text": "Gate : Additional Cost", "heading": false },
+          {
+            "id": "532",
+            "text": "Sump & Spectic Tank : ₹24 /liter",
+            "heading": false
+          },
+          {
+            "id": "533",
+            "text": "Electrical Connection : Not Included",
+            "heading": false
+          },
+          {
+            "id": "534",
+            "text": "Building Plan Approval : Not Included",
+            "heading": false
+          },
+          {
+            "id": "535",
+            "text": "Elevation Special Materials : Additional Cost",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "537",
+        "name": "Government sanction assistance",
+        "rows": [
+          {
+            "id": "538",
+            "text": "Construction Plan Sanction",
+            "heading": false
+          },
+          {
+            "id": "539",
+            "text": "Temporary Electricity Connection",
+            "heading": false
+          },
+          {
+            "id": "540",
+            "text": "Permanent Electrical Connection",
+            "heading": false
+          },
+          { "id": "541", "text": "Water Connection", "heading": false },
+          { "id": "542", "text": "Sewage Connection", "heading": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond",
+    "slug": "diamond",
+    "rate": 2499,
+    "live": true,
+    "picks": ["773", "777", "778"],
+    "sections": [
+      {
+        "id": "772",
+        "name": "Highlights",
+        "rows": [
+          { "id": "773", "text": "Sump 3000 liters", "heading": false },
+          { "id": "774", "text": "Septic Tank 3000 liters", "heading": false },
+          {
+            "id": "775",
+            "text": "Compound wall (500 Sq feet Maximum)",
+            "heading": false,
+            "key": "Compound wall"
+          },
+          { "id": "776", "text": "False Celling", "heading": false },
+          { "id": "777", "text": "Modular Kitchen", "heading": false },
+          { "id": "778", "text": "TV Unit", "heading": false },
+          { "id": "779", "text": "AC", "heading": false },
+          { "id": "780", "text": "Geyser", "heading": false },
+          { "id": "781", "text": "Light and Fans", "heading": false }
+        ]
+      },
+      {
+        "id": "783",
+        "name": "Layout",
+        "rows": [
+          { "id": "784", "text": "2D layout Plan", "heading": false },
+          {
+            "id": "785",
+            "text": "3D Exterior Visualization",
+            "heading": false
+          },
+          {
+            "id": "786",
+            "text": "Structural Design Blueprint",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "788",
+        "name": "Superstructure",
+        "rows": [
+          {
+            "id": "789",
+            "text": "Cement : Ultrateach",
+            "heading": false,
+            "key": "Cement"
+          },
+          {
+            "id": "790",
+            "text": "Steel : ARS",
+            "heading": false,
+            "key": "Steel"
+          },
+          { "id": "791", "text": "Masonry Work : M-Sand", "heading": false },
+          { "id": "792", "text": "Plastering Work : P-Sand", "heading": false },
+          {
+            "id": "793",
+            "text": "Basement Height : Up to 3 Feet",
+            "heading": false,
+            "key": "Basement height"
+          },
+          {
+            "id": "794",
+            "text": "Partiotion Wall : Red Bricks",
+            "heading": false,
+            "key": "Partition wall"
+          },
+          {
+            "id": "795",
+            "text": "Exterior Wall : 9 inch Thickness Wall",
+            "heading": false
+          },
+          {
+            "id": "796",
+            "text": "Interior Wall : 4 inch Thickness wall",
+            "heading": false
+          },
+          {
+            "id": "797",
+            "text": "Concrete Grade : M20",
+            "heading": false,
+            "key": "Concrete grade"
+          },
+          {
+            "id": "798",
+            "text": "Floor to Floor Height : 10 Feet",
+            "heading": false,
+            "key": "Floor to floor height"
+          },
+          {
+            "id": "799",
+            "text": "Steel Reinforcement : As Per Indian Standard Codes",
+            "heading": false
+          },
+          { "id": "800", "text": "Parapet Wall : 3 Feet", "heading": false }
+        ]
+      },
+      {
+        "id": "802",
+        "name": "Bathroom",
+        "rows": [
+          { "id": "803", "text": "Tile", "heading": true },
+          {
+            "id": "804",
+            "text": "Wall Tiles Coverage : Full height",
+            "heading": false
+          },
+          {
+            "id": "805",
+            "text": "Size : 2' x2 ' Vitrified Tiles",
+            "heading": false
+          },
+          {
+            "id": "806",
+            "text": "Budget : Up to ₹ 55 /Sqft",
+            "heading": false,
+            "key": "Bathroom wall tiles"
+          },
+          { "id": "807", "text": "Fittings", "heading": true },
+          {
+            "id": "808",
+            "text": "Bath & CP Fittings Brand : Parryware",
+            "heading": false
+          },
+          {
+            "id": "809",
+            "text": "size : 2' x1 ' Vitrified Tiles",
+            "heading": false
+          },
+          {
+            "id": "810",
+            "text": "Budget : ₹18,000",
+            "heading": false,
+            "key": "Bath fittings"
+          },
+          {
+            "id": "811",
+            "text": "Features : Wall -Mounted EWC, Wall-Mounted Wah Basin,Pillar Tap, Health Faucet,Shower Set 2 in 1 Wall Mixer",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "813",
+        "name": "Kitchen & dining",
+        "rows": [
+          { "id": "814", "text": "Kitchen", "heading": true },
+          { "id": "815", "text": "Wall Tiles : ₹50/Sqft", "heading": false },
+          {
+            "id": "816",
+            "text": "Sink Faucet Budget : ₹2,000",
+            "heading": false
+          },
+          {
+            "id": "817",
+            "text": "Granit Budget : ₹130",
+            "heading": false,
+            "key": "Kitchen top"
+          },
+          {
+            "id": "818",
+            "text": "Sink : SS sink with drain ( ₹3500)",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "820",
+        "name": "Doors & windows",
+        "rows": [
+          {
+            "id": "821",
+            "text": "Main door : Malaysian Teak (35mm)",
+            "heading": false
+          },
+          {
+            "id": "822",
+            "text": "Room doors : Flush door with sal wood frame",
+            "heading": false
+          },
+          {
+            "id": "823",
+            "text": "Bathromm doors : WPC door",
+            "heading": false
+          },
+          {
+            "id": "824",
+            "text": "Windows : UPVC Sliding Window",
+            "heading": false,
+            "key": "Window type"
+          },
+          { "id": "825", "text": "Railings : Mild Steel", "heading": false }
+        ]
+      },
+      {
+        "id": "827",
+        "name": "Painting",
+        "rows": [
+          {
+            "id": "828",
+            "text": "Interor : Asian Tractor Emulsion",
+            "heading": false
+          },
+          { "id": "829", "text": "Exterior : Asian Ace", "heading": false }
+        ]
+      },
+      {
+        "id": "831",
+        "name": "Flooring",
+        "rows": [
+          {
+            "id": "832",
+            "text": "Interior : 4 x2 Vitrified tiles (₹45/Sqft)",
+            "heading": false
+          },
+          {
+            "id": "833",
+            "text": "Balcony : 2 x 2 tiles (₹35/Sqft)",
+            "heading": false
+          },
+          { "id": "834", "text": "Brand : Kajaria", "heading": false }
+        ]
+      },
+      {
+        "id": "836",
+        "name": "Electrical",
+        "rows": [
+          { "id": "837", "text": "Wiring : Finolex FRLS", "heading": false },
+          { "id": "838", "text": "Switches : GM", "heading": false },
+          {
+            "id": "839",
+            "text": "Extra AC Point : Living room",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "841",
+        "name": "Free benefits",
+        "rows": [
+          {
+            "id": "842",
+            "text": "Terminate -resistant Basement",
+            "heading": false
+          },
+          { "id": "843", "text": "MS Railing", "heading": false },
+          { "id": "844", "text": "Granite staircase", "heading": false },
+          { "id": "845", "text": "Terrace waterproofing", "heading": false },
+          { "id": "846", "text": "Overhead water tank", "heading": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "royal",
+    "name": "Royal",
+    "slug": "royal",
+    "rate": 3049,
+    "live": true,
+    "picks": ["573", "587", "596"],
+    "sections": [
+      {
+        "id": "549",
+        "name": "Layout",
+        "rows": [
+          { "id": "550", "text": "2D layout Plan", "heading": false },
+          {
+            "id": "551",
+            "text": "3D Exterior Visualization",
+            "heading": false
+          },
+          { "id": "552", "text": "Partial 3D Floor Plan", "heading": false },
+          {
+            "id": "553",
+            "text": "Structural Design Blueprint",
+            "heading": false
+          },
+          { "id": "554", "text": "Electrical System Plan", "heading": false },
+          { "id": "555", "text": "Plumbing System Layout", "heading": false },
+          {
+            "id": "556",
+            "text": "Geotechinical Investigation Report",
+            "heading": false
+          },
+          {
+            "id": "557",
+            "text": "Furniture Arrangement : All Floor (2D)",
+            "heading": false
+          },
+          {
+            "id": "558",
+            "text": "Site Analysis & Master Plan",
+            "heading": false
+          },
+          {
+            "id": "559",
+            "text": "Interior Perspectives : All Floors (3D)",
+            "heading": false
+          },
+          {
+            "id": "560",
+            "text": "Interior Finish Schedules : All Rooms (2D)",
+            "heading": false
+          },
+          { "id": "561", "text": "Virtual Interior Tour", "heading": false },
+          {
+            "id": "562",
+            "text": "Landscape Architecural Plans",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "564",
+        "name": "Superstructure",
+        "rows": [
+          {
+            "id": "565",
+            "text": "Cement : Ultratech / Coramandel / JSW",
+            "heading": false,
+            "key": "Cement"
+          },
+          {
+            "id": "566",
+            "text": "Steel : TATA / JSW or Equivalent",
+            "heading": false,
+            "key": "Steel"
+          },
+          {
+            "id": "567",
+            "text": "Masonry Work : River-Sand",
+            "heading": false
+          },
+          {
+            "id": "568",
+            "text": "Plastering Work : River Sand",
+            "heading": false
+          },
+          {
+            "id": "569",
+            "text": "Basement Height : Up to 5 Feet",
+            "heading": false,
+            "key": "Basement height"
+          },
+          {
+            "id": "570",
+            "text": "Partiotion Wall : Wire - cut Bricks",
+            "heading": false,
+            "key": "Partition wall"
+          },
+          {
+            "id": "571",
+            "text": "Exterior Wall : 9 inch Thickness Wire -Cut Bricks",
+            "heading": false
+          },
+          {
+            "id": "572",
+            "text": "Interior Wall : 4 inch Thickness Wire -Cut Bricks",
+            "heading": false
+          },
+          {
+            "id": "573",
+            "text": "Concrete Grade : M25",
+            "heading": false,
+            "key": "Concrete grade"
+          },
+          {
+            "id": "574",
+            "text": "Floor to Floor Height : 12 Feet",
+            "heading": false,
+            "key": "Floor to floor height"
+          },
+          {
+            "id": "575",
+            "text": "Steel Reinforcement : As Per Indian Standard Codes",
+            "heading": false
+          },
+          {
+            "id": "576",
+            "text": "Parapet Wall : 3.5 Feet Height, 6 inch Thick (or) Toughened Glass Railing (optional)",
+            "heading": false
+          },
+          {
+            "id": "577",
+            "text": "Lift Pit : RCC (if required )",
+            "heading": false
+          },
+          { "id": "578", "text": "Base ; RCC Concrete Slab", "heading": false }
+        ]
+      },
+      {
+        "id": "580",
+        "name": "Bathroom",
+        "rows": [
+          { "id": "581", "text": "Wall Tiles", "heading": true },
+          {
+            "id": "582",
+            "text": "Coverage : Full Height (Up to Celling)",
+            "heading": false
+          },
+          {
+            "id": "583",
+            "text": "Size : 4' x 2' Vitrified Tiles",
+            "heading": false
+          },
+          {
+            "id": "584",
+            "text": "Budget : Up to ₹ 130/sqft",
+            "heading": false,
+            "key": "Bathroom wall tiles"
+          },
+          { "id": "585", "text": "Bath & CP Fittings", "heading": true },
+          {
+            "id": "586",
+            "text": "Brand : Kohler /AMERICAN Standard /Grohe",
+            "heading": false
+          },
+          {
+            "id": "587",
+            "text": "Budget : Up to ₹ 60,000 per Bathroom",
+            "heading": false,
+            "key": "Bath fittings"
+          },
+          {
+            "id": "588",
+            "text": "Features : Concealed EWC,Countertop Wash Basin ,Marble Counter Slab ,Pillar Tap ,Health Faucet ,Shower Set,Concealed Wall Mixer",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "590",
+        "name": "Plumbing",
+        "rows": [
+          { "id": "591", "text": "Plumbing Pipes & Fittings", "heading": true },
+          { "id": "592", "text": "Internal : CPVC", "heading": false },
+          { "id": "593", "text": "External : UPVC", "heading": false },
+          { "id": "594", "text": "Brand : Finolex / Jindal", "heading": false },
+          { "id": "595", "text": "RCC Overhead Tank", "heading": true },
+          {
+            "id": "596",
+            "text": "Capacity : Up to ,3,000 Liters",
+            "heading": false,
+            "key": "Overhead tank capacity"
+          },
+          {
+            "id": "597",
+            "text": "Additional : Waterproofing Included Solar Heater Plumbing Lines",
+            "heading": false
+          },
+          { "id": "598", "text": "Solar Heater", "heading": true },
+          {
+            "id": "599",
+            "text": "Solar Heater Plumbing Included : If Required",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "601",
+        "name": "Kitchen & dining",
+        "rows": [
+          { "id": "602", "text": "Kitchen", "heading": true },
+          {
+            "id": "603",
+            "text": "Wall Tiles : Vitrified Designer Tiles (4' x 2') - Up to ₹130/Sqft",
+            "heading": false
+          },
+          {
+            "id": "604",
+            "text": "Kitchen Top : Quartz Stone - Up to ₹ 300/Sqft",
+            "heading": false,
+            "key": "Kitchen top"
+          },
+          {
+            "id": "605",
+            "text": "Sink Faucet : Floor -Mounted Pull -Out Faucet - Up to ₹7,500",
+            "heading": false
+          },
+          {
+            "id": "606",
+            "text": "Kitchen Sink : Multifunction Sink - Up to ₹17,000",
+            "heading": false
+          },
+          { "id": "607", "text": "Dining", "heading": true },
+          {
+            "id": "608",
+            "text": "Wash Basin : Premium Designer Collection with Marble Counter and Desinger Tap",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "610",
+        "name": "Doors",
+        "rows": [
+          { "id": "611", "text": "Main Door", "heading": true },
+          {
+            "id": "612",
+            "text": "Option 1 : Desinger Wood Door",
+            "heading": false
+          },
+          { "id": "613", "text": "Dimensions : 8' x 5'", "heading": false },
+          {
+            "id": "614",
+            "text": "Option 2 : Security Steel Door -Stainless Steel with Digital Lock",
+            "heading": false
+          },
+          { "id": "615", "text": "Dimensions : 8' x 4.5'", "heading": false },
+          { "id": "616", "text": "Room Doors", "heading": true },
+          {
+            "id": "617",
+            "text": "Standard : Flush Door With Laminate , Ghana Wood Frame",
+            "heading": false
+          },
+          { "id": "618", "text": "Dimensions : 8' x 3.5'", "heading": false },
+          { "id": "619", "text": "Bathroom Door", "heading": true },
+          {
+            "id": "620",
+            "text": "Material : Flush Door with Desinger Laminate",
+            "heading": false
+          },
+          { "id": "621", "text": "Dimensions : 8' x 3'", "heading": false }
+        ]
+      },
+      {
+        "id": "623",
+        "name": "Windows & railings",
+        "rows": [
+          { "id": "624", "text": "Window", "heading": true },
+          {
+            "id": "625",
+            "text": "Type : UPVC Coloured Open Window",
+            "heading": false,
+            "key": "Window type"
+          },
+          {
+            "id": "626",
+            "text": "Maximum Size : No Restrictions",
+            "heading": false
+          },
+          { "id": "627", "text": "Glass : Toughened Glass", "heading": false },
+          { "id": "628", "text": "Railings", "heading": true },
+          {
+            "id": "629",
+            "text": "Staircase : Toughened Glass with SS,Wood ,or Aluminum Railing",
+            "heading": false
+          },
+          {
+            "id": "630",
+            "text": "Balcony : 10mm Full Toughened Glass with Grade with Aluminum Railing for Limited Area",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "632",
+        "name": "Painting",
+        "rows": [
+          { "id": "633", "text": "Interior Painting", "heading": true },
+          {
+            "id": "634",
+            "text": "Wall Putty : 2 coats of Birla wall putty",
+            "heading": false
+          },
+          {
+            "id": "635",
+            "text": "Wall Pain : 1 coat of primer ,2 coats of Royale Luxury Emulsion",
+            "heading": false
+          },
+          {
+            "id": "636",
+            "text": "Ceiling Paint : 1 Coat of Primer ,2 Cpoats of Royale Luxury Emulsion",
+            "heading": false
+          },
+          { "id": "637", "text": "Exterior Painting", "heading": true },
+          {
+            "id": "638",
+            "text": "Exterior Paint : 1 coat of primer , 2 coats of Asian Apex Ultima Protek",
+            "heading": false
+          },
+          {
+            "id": "639",
+            "text": "Elevation Putty : 2 coats of Birla wallseal Waterproofing on all side of the eleveation",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "641",
+        "name": "Flooring",
+        "rows": [
+          { "id": "642", "text": "Interior", "heading": true },
+          {
+            "id": "643",
+            "text": "Living , Dining : Budget - Up to ₹125/Sqft",
+            "heading": false
+          },
+          {
+            "id": "644",
+            "text": "Balcony & Utility : 2' x 2' Tiles- Up to ₹ 60/Sqft",
+            "heading": false
+          },
+          {
+            "id": "645",
+            "text": "Brand : Kajaria / Accord /Granite /Indian Marble",
+            "heading": false
+          },
+          { "id": "646", "text": "Exterior", "heading": true },
+          {
+            "id": "647",
+            "text": "Staircase : Marble- Up to ₹230/Sqft",
+            "heading": false
+          },
+          {
+            "id": "648",
+            "text": "Car Parking : Granite - Up to ₹ 125/Sqft",
+            "heading": false
+          },
+          {
+            "id": "649",
+            "text": "Terrace : Exterior Grade Vitrified Tiles with Waterproofing",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "651",
+        "name": "Electrical",
+        "rows": [
+          { "id": "652", "text": "Wiring", "heading": true },
+          { "id": "653", "text": "Brand : Havells", "heading": false },
+          {
+            "id": "654",
+            "text": "Type : FRLS (Fire Retardant Low Smoke)",
+            "heading": false
+          },
+          { "id": "655", "text": "Switches", "heading": true },
+          {
+            "id": "656",
+            "text": "Type : Touch Switches with Glass Plates",
+            "heading": false
+          },
+          { "id": "657", "text": "Points : No Restriction", "heading": false },
+          { "id": "658", "text": "Brand : Harvells", "heading": false },
+          { "id": "659", "text": "Electrical Outlets", "heading": true },
+          {
+            "id": "660",
+            "text": "Required Outlets : Lifts, DG, Curtain Motors, Swimming Pool,RO Plant, Pressure Pump, Intercom, Surveilance System ,Exterior Light Point,Gate Automation , Lightning Arrester,Hybrid Solar Heater, Water Fountain,HVAC System",
+            "heading": false
+          },
+          { "id": "661", "text": "Electrical Panel Board", "heading": true },
+          {
+            "id": "662",
+            "text": "Capacity : Up to 2 Service Connections",
+            "heading": false
+          },
+          {
+            "id": "663",
+            "text": "Type : RLCB (Residual LeakageCircuit Breaker ) Exterior Grade",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "665",
+        "name": "Free benefits",
+        "rows": [
+          {
+            "id": "666",
+            "text": "Terminate -resistant Basement",
+            "heading": false
+          },
+          { "id": "667", "text": "Granite -clad staircase", "heading": false },
+          { "id": "668", "text": "SS Railing for Staircase", "heading": false },
+          {
+            "id": "669",
+            "text": "Parapet wall Construction",
+            "heading": false
+          },
+          {
+            "id": "670",
+            "text": "Damp Proofing for Terrace",
+            "heading": false
+          },
+          {
+            "id": "671",
+            "text": "Loft and Shelf Construction",
+            "heading": false
+          },
+          {
+            "id": "672",
+            "text": "Kitchen Granite Countertop",
+            "heading": false
+          },
+          { "id": "673", "text": "Overhead water Tank", "heading": false }
+        ]
+      },
+      {
+        "id": "675",
+        "name": "Items not included",
+        "rows": [
+          {
+            "id": "676",
+            "text": "Compound wall : ₹ 390/Sqft",
+            "heading": false,
+            "key": "Compound wall"
+          },
+          { "id": "677", "text": "Gate : Additional Cost", "heading": false },
+          {
+            "id": "678",
+            "text": "Sump & Spectic Tank : ₹24 /liter",
+            "heading": false
+          },
+          {
+            "id": "679",
+            "text": "Electrical Connection : Not Included",
+            "heading": false
+          },
+          {
+            "id": "680",
+            "text": "Building Plan Approval : Not Included",
+            "heading": false
+          },
+          {
+            "id": "681",
+            "text": "Elevation Special Materials : Additional Cost",
+            "heading": false
+          }
+        ]
+      },
+      {
+        "id": "683",
+        "name": "Government sanction assistance",
+        "rows": [
+          {
+            "id": "684",
+            "text": "Construction Plan Sanction",
+            "heading": false
+          },
+          {
+            "id": "685",
+            "text": "Temporary Electricity Connection",
+            "heading": false
+          },
+          {
+            "id": "686",
+            "text": "Permanent Electrical Connection",
+            "heading": false
+          },
+          { "id": "687", "text": "Water Connection", "heading": false },
+          { "id": "688", "text": "Sewage Connection", "heading": false }
+        ]
+      }
+    ]
+  }
+]

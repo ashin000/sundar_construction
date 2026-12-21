@@ -1,0 +1,49 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function access() {
+   return get(/databases/$(database)/documents/settings/access).data;
+  }
+  function owner() {
+   return request.auth != null && access().ownerUid == request.auth.uid;
+  }
+  function editor() {
+   return request.auth != null && (owner() || access().get("clientUid", "") == request.auth.uid);
+  }
+  match /settings/access {
+   allow get: if editor();
+   allow update: if owner() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['clientUid'])
+     && request.resource.data.clientUid is string && request.resource.data.clientUid.size() <= 128;
+  }
+  function validSnapshot() {
+   return request.resource.data.payload is string && request.resource.data.payload.size() <= 850000
+     && request.resource.data.rev is int && request.resource.data.rev > 0;
+  }
+  match /website/live {
+   allow get: if true;
+   allow create,update: if editor() && validSnapshot()
+     && request.resource.data.keys().hasOnly(['payload','rev','media','updatedAt'])
+     && request.resource.data.media is map
+     && getAfter(/databases/$(database)/documents/editor/latest).data.rev == request.resource.data.rev
+     && getAfter(/databases/$(database)/documents/editor/latest).data.kind == 'published';
+  }
+  match /editor/latest {
+   allow get: if editor();
+   allow create,update: if editor() && validSnapshot()
+     && request.resource.data.kind in ['draft','published']
+     && ((!exists(/databases/$(database)/documents/editor/latest) && request.resource.data.rev==1)
+     || (exists(/databases/$(database)/documents/editor/latest) && request.resource.data.rev==resource.data.rev+1));
+  }
+  match /revisions/{version} {
+   allow get: if editor();
+   allow create: if editor() && validSnapshot() &&
+     getAfter(/databases/$(database)/documents/editor/latest).data.rev == request.resource.data.rev;
+  }
+  match /images/{photo} {
+   allow get: if (exists(/databases/$(database)/documents/website/live)
+     && get(/databases/$(database)/documents/website/live).data.media.get(photo,false) == true) || editor();
+   allow create: if editor() && request.resource.data.keys().hasOnly(['data','createdAt'])
+      && request.resource.data.data is bytes && request.resource.data.data.size() <= 700000;
+  }
+ }
+}
